@@ -5,10 +5,11 @@ import { Routes,Route } from 'react-router-dom'
 import CreateProducr from './pages/CreateProducr'
 import Billing from './pages/Billing'
 import PrintedBill from './pages/PrintedBill'
-
+import { ServerProvider } from './Context'
 const App = () => {
   return (
-    <div >
+    <ServerProvider>
+  <div >
       <Nav/>
       <Routes>
         <Route path='/' element={<Home/>}/>
@@ -20,7 +21,9 @@ const App = () => {
 
       
     </div>
-  )
+
+    </ServerProvider>
+     )
 }
 
 export default App
