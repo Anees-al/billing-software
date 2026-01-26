@@ -5,7 +5,7 @@ import productModel from "../models/productModels.js";
 export const createProduct=async(req,res)=>{
     try {
         const {productName,productCode,price,discount,category}=req.body;
-        if(!productName||!productCode||!price||!discount||!category){
+        if(!productName||!productCode||price===undefined||discount===undefined||!category){
             return res.status(400).json({message:'please fill alll the fields'});
 
         }

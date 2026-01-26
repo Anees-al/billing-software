@@ -5,7 +5,7 @@ const ProductSchema=new mongoose.Schema({
     productCode:{type:String,required:true,unique:true},
     price:{type:Number,required:true},
     discount:{type:Number},
-    category:{type:String,require:true,enum:["veg","non-veg"]}
+    category:{type:String,require:true,enum:["veg","nonveg"]}
 })
 
 
