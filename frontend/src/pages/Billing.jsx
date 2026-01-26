@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
-import { useServer } from '../Context';
+import { useServer } from '../Content';
 
 const Billing = () => {
   const [products, setproducts] = useState([]);
   const [cart, setCart] = useState([]);
   const [qty, setQty] = useState({});
   const navigate = useNavigate();
-  const server = useServer();
+  const {BASE_URL} = useServer();
 
   const totalPrice = cart.reduce((acc, item) => acc + (item.price - item.discount), 0);
   const totalwithgst = Math.floor(totalPrice * 0.03);
@@ -16,14 +16,14 @@ const Billing = () => {
   useEffect(() => {
     const fetchproducts = async () => {
       try {
-        const res = await axios.get(`${server}/api/product/allproducts`);
+        const res = await axios.get(`${BASE_URL}/api/product/allproducts`);
         setproducts(res.data.products);
       } catch (error) {
         alert("Check your server connection: " + error);
       }
     };
     fetchproducts();
-  }, [server]);
+  }, []);
 
   const handleAdd = (item) => {
     const quantity = qty[item._id] || 1;

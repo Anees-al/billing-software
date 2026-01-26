@@ -1,8 +1,12 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
+import { useServer } from '../Content';
 
 const Home = () => {
   const navigate = useNavigate();
+  const {BASE_URL}=useServer();
+
+  console.log(BASE_URL)
 
   return (
     // changed flex-row to flex-col (mobile) and md:flex-row (tablet/desktop)

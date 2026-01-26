@@ -38,7 +38,7 @@ const PrintedBill = () => {
     <div className="flex flex-col justify-center">
 
     
-        <div className="p-10 w-[500px] mx-auto border border-black mt-10 mb-10 ">
+        <div className="p-10 w-[300px] sm:w-[500px] mx-auto border border-black mt-10 mb-10 ">
             <h1 className="text-2xl font-bold mb-1 text-center">Elite restaurants</h1>
             <p className="text-sxs font-semibold text-center mb-4">phone:894567388,8967485003</p>
       <h1 className="text-xl font-bold mb-4 text-center">Billing Receipt</h1>
