@@ -8,7 +8,7 @@ import { ApiProvider } from './Content.jsx'
 createRoot(document.getElementById('root')).render(
   
   <ApiProvider>
-    <BrowserRouter>
+    <BrowserRouter basename='/billing-software'>
     <App />
   </BrowserRouter>
   </ApiProvider>
