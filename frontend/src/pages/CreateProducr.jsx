@@ -39,7 +39,7 @@ const CreateProducr = () => {
     <div className='flex flex-col justify-center items-center min-h-screen ' >
 
       <h1 className='text-4xl font-black font-gray-800 mb-6'>Create products</h1>
-      <form className='flex flex-col border-2 rounded-lg border-gray-500 w-[500px] h-[450px] p-7 gap-3' onSubmit={handleSubmit}>
+      <form className='flex flex-col border-2 rounded-lg border-gray-500 w-[380px] sm:w-[500px] h-[470px] p-7 gap-3' onSubmit={handleSubmit}>
           <div className='flex flex-row gap-2'>
             <label className='w-40 font-semibold'>Name of the product</label>
             <input type="text" name="productName" value={formdata.productName} onChange={handleInputChange} placeholder='enter the product'  className='p-2 border-gray-500 border rounded-lg' />
